@@ -1,1 +1,5 @@
-Welcome to the practiceMonitor wiki!
+# Welcome to the PracticeMonitor wiki!
+
+* Project Info
+* Design Goals
+* Implementation Details
